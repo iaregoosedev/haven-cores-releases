@@ -1,6 +1,6 @@
 {
-  "versionCode": 90,
-  "versionName": "0.1.90",
-  "apk": "haven/Haven-0.1.90.apk",
-  "notes": "\u2022 Cases turn like the game page's 3D case: side showing on the right\n\u2022 Library tiles stand their boxes upright at the game page's resting turn\n\u2022 Library tiles: box art sized to its own corner, clear of the system name"
+  "versionCode": 93,
+  "versionName": "0.1.93",
+  "apk": "haven/Haven-0.1.93.apk",
+  "notes": "\u2022 Platform cards stack up to three boxes when a system has several games\n\u2022 Library: compact platform cards (mark, name, count and one box)\n\u2022 Covers are the real box picture, drawn flat: no drawn cases, carts or spines"
 }
