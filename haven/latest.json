@@ -1,6 +1,6 @@
 {
-  "versionCode": 84,
-  "versionName": "0.1.84",
-  "apk": "haven/Haven-0.1.84.apk",
-  "notes": "\u2022 RetroAchievements for DS games in Haven's player\n\u2022 Layout editor: drag-resize screens, DS screens placed apart\n\u2022 Layout editor: move and resize the screen and touch controls"
+  "versionCode": 87,
+  "versionName": "0.1.87",
+  "apk": "haven/Haven-0.1.87.apk",
+  "notes": "\u2022 Layout editor: hide controls, snap to centre, ask before leaving; lock melonDS screen options\n\u2022 Layouts with and without a game controller\n\u2022 Sound on/off in the in-game menu"
 }
