@@ -10,7 +10,7 @@ Downloads for the [Haven](https://github.com/iaregoosedev/haven) Android launche
 | Core | What it is | Licence |
 | --- | --- | --- |
 | `gba` | Game Boy Advance; games can also be joined by a link cable (older Haven versions also used it for Game Boy and Game Boy Color). Built from [mgba-splitscreen](https://github.com/Spuds0588/mgba-splitscreen) (commit a8cb708), on [mGBA](https://mgba.io), with Haven's changes. | MPL-2.0 |
-| `ds` | Nintendo DS. Built from [melonDS DS](https://github.com/JesseTG/melonds-ds) 1.4.0, on [melonDS](https://melonds.kuribo64.net), with a small build fix and melonDS's OpenGL renderer ported to OpenGL ES 3.0 (release 2 and later) for higher internal resolutions, texture filtering and smooth 2D for it (release 4 and later), and closing the gaps between polygons with sharp and xBR texture filtering (release 6 and later). | GPL-3.0 |
+| `ds` | Nintendo DS. Built from [melonDS DS](https://github.com/JesseTG/melonds-ds) 1.4.0, on [melonDS](https://melonds.kuribo64.net), with a small build fix and melonDS's OpenGL renderer ported to OpenGL ES 3.0 (release 2 and later) for higher internal resolutions, texture filtering and smooth 2D for it (release 4 and later), and closing the gaps between polygons with sharp and xBR texture filtering (release 6 and later; release 7 keeps decals such as flowers when closing gaps). | GPL-3.0 |
 | `gb` | Game Boy and Game Boy Color. Built from [SameBoy](https://github.com/LIJI32/SameBoy) v1.0.5 by Lior Halphon, with Haven's changes. | MIT (Expat) |
 | `psp` | PlayStation Portable. Built from [PPSSPP](https://github.com/hrydgard/ppsspp) v1.20.4, unchanged; each zip also carries PPSSPP's run-time assets (fonts, VFPU tables). | GPL-2.0-or-later |
 
