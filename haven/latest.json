@@ -1,6 +1,6 @@
 {
-  "versionCode": 87,
-  "versionName": "0.1.87",
-  "apk": "haven/Haven-0.1.87.apk",
-  "notes": "\u2022 Layout editor: hide controls, snap to centre, ask before leaving; lock melonDS screen options\n\u2022 Layouts with and without a game controller\n\u2022 Sound on/off in the in-game menu"
+  "versionCode": 90,
+  "versionName": "0.1.90",
+  "apk": "haven/Haven-0.1.90.apk",
+  "notes": "\u2022 Cases turn like the game page's 3D case: side showing on the right\n\u2022 Library tiles stand their boxes upright at the game page's resting turn\n\u2022 Library tiles: box art sized to its own corner, clear of the system name"
 }
