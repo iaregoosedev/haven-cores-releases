@@ -1,6 +1,6 @@
 {
-  "versionCode": 122,
-  "versionName": "0.1.122",
-  "apk": "haven/Haven-0.1.122.apk",
-  "notes": "\u2022 Switch: keep kotlin.Pair in release builds\n\u2022 Switch: play Nintendo Switch homebrew in Haven's own player\n\u2022 DS: core release 7, which keeps decals like flowers when closing gaps; switching renderer keeps your place"
+  "versionCode": 126,
+  "versionName": "0.1.126",
+  "apk": "haven/Haven-0.1.126.apk",
+  "notes": "\u2022 Merge Switch NSP updates, DLC and graphics settings\n\u2022 Settings: Credits & licences\n\u2022 Switch: graphics settings and a custom GPU driver picker\n\u2022 Switch: NSP updates and DLC install, clearer errors for packages"
 }
