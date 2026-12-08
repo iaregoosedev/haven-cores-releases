@@ -1,6 +1,6 @@
 {
-  "versionCode": 127,
-  "versionName": "0.1.127",
-  "apk": "haven/Haven-0.1.127.apk",
-  "notes": "\u2022 Settings in tabs with submenus; Switch dump names find their box art"
+  "versionCode": 133,
+  "versionName": "0.1.133",
+  "apk": "haven/Haven-0.1.133.apk",
+  "notes": "Wii and GameCube now play in Haven's own player, with real box art and titles read from the disc.\n\u2022 LaunchBox names become titles only when they're the same title\n\u2022 Merge Wii and GameCube module\n\u2022 Wii and GameCube in Haven's player (Dolphin), with DolphinBar support\n\u2022 Merge Switch: case opens on a game's first visit\n\u2022 Detail page: the case opens on a game's first visit too\n\u2022 Wii/GameCube art and titles from the disc header"
 }
