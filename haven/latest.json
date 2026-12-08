@@ -1,6 +1,6 @@
 {
-  "versionCode": 115,
-  "versionName": "0.1.115",
-  "apk": "haven/Haven-0.1.115.apk",
-  "notes": "\u2022 Merge DS smoothing switches\n\u2022 DS: smooth textures and smooth 2D switches; note on supersampling\n\u2022 DS: core release 4, which offers its smoothing options\n\u2022 DS: core release 3 (smoothing options) and anti-aliased downscaling\n\u2022 Player: stop leaking a savestate with every rewind point"
+  "versionCode": 117,
+  "versionName": "0.1.117",
+  "apk": "haven/Haven-0.1.117.apk",
+  "notes": "\u2022 Player: graphics settings change without restarting the game\n\u2022 DS: core release 5, which keeps dithered transparency intact when smoothing"
 }
