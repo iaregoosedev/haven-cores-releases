@@ -1,6 +1,6 @@
 {
-  "versionCode": 107,
-  "versionName": "0.1.107",
-  "apk": "haven/Haven-0.1.107.apk",
-  "notes": "PSP games get a Graphics tab: resolution up to 5\u00d7, texture filtering and upscaling, and options for slow games.\n\u2022 PSP: a Graphics tab for PPSSPP's rendering options\n\u2022 Haven plays games only in its own player; Settings regrouped"
+  "versionCode": 110,
+  "versionName": "0.1.110",
+  "apk": "haven/Haven-0.1.110.apk",
+  "notes": "\u2022 Merge DS Graphics tab\n\u2022 DS: a Graphics tab with melonDS's OpenGL renderer and resolution\n\u2022 DS: core release 2, with melonDS's OpenGL renderer on OpenGL ES"
 }
