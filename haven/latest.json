@@ -1,6 +1,6 @@
 {
-  "versionCode": 105,
-  "versionName": "0.1.105",
-  "apk": "haven/Haven-0.1.105.apk",
-  "notes": "\u2022 Merge GB module: SameBoy core\n\u2022 Merge DS module: melonDS DS core\n\u2022 Merge PSP module: PPSSPP core\n\u2022 LibretroDroid HAVEN.md: VFS v3 and core shutdown\n\u2022 PSP: homebrew, failed boots and rewind\n\u2022 DS: play on Haven's own melonDS DS build\n\u2022 Game Boy and Game Boy Color play on their own core: SameBoy\n\u2022 PSP in Haven's player: PPSSPP core from haven-cores, PSP pad\n\u2022 RetroAchievements: one-step sign-in with username and password"
+  "versionCode": 107,
+  "versionName": "0.1.107",
+  "apk": "haven/Haven-0.1.107.apk",
+  "notes": "PSP games get a Graphics tab: resolution up to 5\u00d7, texture filtering and upscaling, and options for slow games.\n\u2022 PSP: a Graphics tab for PPSSPP's rendering options\n\u2022 Haven plays games only in its own player; Settings regrouped"
 }
