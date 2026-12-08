@@ -1,6 +1,6 @@
 {
-  "versionCode": 93,
-  "versionName": "0.1.93",
-  "apk": "haven/Haven-0.1.93.apk",
-  "notes": "\u2022 Platform cards stack up to three boxes when a system has several games\n\u2022 Library: compact platform cards (mark, name, count and one box)\n\u2022 Covers are the real box picture, drawn flat: no drawn cases, carts or spines"
+  "versionCode": 96,
+  "versionName": "0.1.96",
+  "apk": "haven/Haven-0.1.96.apk",
+  "notes": "\u2022 Link play: controllers follow the players\n\u2022 Touch pads look like the console: cross d-pad, real button colours and places\n\u2022 Polish: update check on return, status bar backing, LaunchBox box fallback"
 }
