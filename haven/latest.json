@@ -1,6 +1,6 @@
 {
-  "versionCode": 79,
-  "versionName": "0.1.79",
-  "apk": "haven/Haven-0.1.79.apk",
-  "notes": "\u2022 In-app updates from GitHub\n\u2022 Game Boy family on the downloaded GBA core (release 3)\n\u2022 Game Boy family on one downloaded core; GBA core out of the APK"
+  "versionCode": 81,
+  "versionName": "0.1.81",
+  "apk": "haven/Haven-0.1.81.apk",
+  "notes": "\u2022 Release through the in-app updater only\n\u2022 Nintendo DS in Haven's player"
 }
