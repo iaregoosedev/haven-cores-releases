@@ -1,6 +1,6 @@
 {
-  "versionCode": 119,
-  "versionName": "0.1.119",
-  "apk": "haven/Haven-0.1.119.apk",
-  "notes": "\u2022 DS: core release 6, which closes the gaps between 3D tiles and keeps textures as drawn\n\u2022 Touch pads: one Haven look on every console, layouts still match"
+  "versionCode": 122,
+  "versionName": "0.1.122",
+  "apk": "haven/Haven-0.1.122.apk",
+  "notes": "\u2022 Switch: keep kotlin.Pair in release builds\n\u2022 Switch: play Nintendo Switch homebrew in Haven's own player\n\u2022 DS: core release 7, which keeps decals like flowers when closing gaps; switching renderer keeps your place"
 }
