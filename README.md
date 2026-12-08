@@ -12,6 +12,7 @@ Downloads for the [Haven](https://github.com/iaregoosedev/haven) Android launche
 | `gba` | Game Boy Advance; games can also be joined by a link cable (older Haven versions also used it for Game Boy and Game Boy Color). Built from [mgba-splitscreen](https://github.com/Spuds0588/mgba-splitscreen) (commit a8cb708), on [mGBA](https://mgba.io), with Haven's changes. | MPL-2.0 |
 | `ds` | Nintendo DS. Built from [melonDS DS](https://github.com/JesseTG/melonds-ds) 1.4.0, on [melonDS](https://melonds.kuribo64.net), with one small build fix. | GPL-3.0 |
 | `gb` | Game Boy and Game Boy Color. Built from [SameBoy](https://github.com/LIJI32/SameBoy) v1.0.5 by Lior Halphon, with Haven's changes. | MIT (Expat) |
+| `psp` | PlayStation Portable. Built from [PPSSPP](https://github.com/hrydgard/ppsspp) v1.20.4, unchanged; each zip also carries PPSSPP's run-time assets (fonts, VFPU tables). | GPL-2.0-or-later |
 
 ## Source
 
