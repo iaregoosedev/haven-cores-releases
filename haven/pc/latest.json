@@ -1,7 +1,7 @@
 {
-  "versionCode": 180,
-  "versionName": "0.1.180",
-  "msi": "haven/pc/Haven-0.1.180.msi",
-  "size": 75284924,
-  "notes": "\u2022 Haven for PC: use the shared own pick-up point logic"
+  "versionCode": 182,
+  "versionName": "0.1.182",
+  "msi": "haven/pc/Haven-0.1.182.msi",
+  "size": 75280828,
+  "notes": "\u2022 Haven for PC: the game gets the keyboard back after the menu closes\n\u2022 Haven for PC: use the shared own pick-up point logic\n\u2022 Phone: ask where to carry on when another device left a game somewhere else"
 }

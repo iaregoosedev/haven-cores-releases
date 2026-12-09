@@ -1,6 +1,6 @@
 {
-  "versionCode": 180,
-  "versionName": "0.1.180",
-  "apk": "haven/Haven-0.1.180.apk",
-  "notes": "\u2022 Haven for PC: use the shared own pick-up point logic"
+  "versionCode": 182,
+  "versionName": "0.1.182",
+  "apk": "haven/Haven-0.1.182.apk",
+  "notes": "\u2022 Haven for PC: the game gets the keyboard back after the menu closes\n\u2022 Haven for PC: use the shared own pick-up point logic\n\u2022 Phone: ask where to carry on when another device left a game somewhere else"
 }
