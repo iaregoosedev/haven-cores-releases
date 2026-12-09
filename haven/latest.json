@@ -1,6 +1,6 @@
 {
-  "versionCode": 160,
-  "versionName": "0.1.160",
-  "apk": "haven/Haven-0.1.160.apk",
-  "notes": "Link a second game from inside a GBA game, and saves that follow you between phone and PC\n\u2022 Haven for PC: get the latest save before a game, send saves before quitting\n\u2022 Link a second game into a running GBA game; resume points sync both ways"
+  "versionCode": 161,
+  "versionName": "0.1.161",
+  "apk": "haven/Haven-0.1.161.apk",
+  "notes": "Haven for PC keeps its settings (cloud saves, sign-ins) even if the file can't be read\n\u2022 Haven for PC: settings survive a bad read; tests get a folder of their own"
 }
