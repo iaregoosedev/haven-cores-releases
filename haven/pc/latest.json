@@ -1,9 +1,9 @@
 {
-  "versionCode": 206,
-  "versionName": "0.1.206",
-  "msi": "haven/pc/Haven-0.1.206.msi",
-  "size": 75407804,
-  "notes": "\u2022 NES and SNES are back, on Haven's own emulators",
-  "sig": "FILgZ0RKvxhq1J0Iu2IJmlpurs1K38XEeu9ivxax/yTjO6tJSGnraUD5cjPlmJtxASPE9u+kIF5fMtuzk5j8AQ==",
-  "sha256": "ac035f1412fec307642ecbe8f88e6bea1f80cf50a215b2099e364df63c41fba7"
+  "versionCode": 208,
+  "versionName": "0.1.208",
+  "msi": "haven/pc/Haven-0.1.208.msi",
+  "size": 75411900,
+  "notes": "\u2022 SNES goes back to Snes9x, on Haven's own build\n\u2022 Credits: FCEUmm is GPL-2.0-or-later",
+  "sig": "v2RRWcmgMo7wGd3Kjk5NfYRoAE+HobV0YzEEgIiRDKjoMHZcKxJOQlG+na+0L+zn8iiIbmdeqS6oSQIbbmwNDg==",
+  "sha256": "adad67a5448ab4c6666125749f273ded00d1868d7328983177f72194b8a10259"
 }

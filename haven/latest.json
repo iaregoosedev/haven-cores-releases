@@ -1,6 +1,6 @@
 {
-  "versionCode": 206,
-  "versionName": "0.1.206",
-  "apk": "haven/Haven-0.1.206.apk",
-  "notes": "\u2022 NES and SNES are back, on Haven's own emulators"
+  "versionCode": 208,
+  "versionName": "0.1.208",
+  "apk": "haven/Haven-0.1.208.apk",
+  "notes": "\u2022 SNES goes back to Snes9x, on Haven's own build\n\u2022 Credits: FCEUmm is GPL-2.0-or-later"
 }
