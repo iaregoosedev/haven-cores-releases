@@ -1,6 +1,6 @@
 {
-  "versionCode": 151,
-  "versionName": "0.1.151",
-  "apk": "haven/Haven-0.1.151.apk",
-  "notes": "DS core 10: ground gaps closed without disturbing buildings, sharper text with Smooth 2D. Saves sync with Google Drive, shared with Haven for PC.\n\u2022 Haven for PC: DS core 10\n\u2022 Merge remote-tracking branch 'origin/main' into rel-main\n\u2022 DS: core release 10, with a Windows fault handler that leaves other code's faults alone\n\u2022 DS: core release 9, which closes ground gaps without disturbing buildings and keeps text sharp with Smooth 2D\n\u2022 Merge Haven for PC\n\u2022 Haven for PC: DS games no longer crash the app\n\u2022 Haven for PC: DS core 8\n\u2022 Haven for PC: the phone's 3D carts and boxes on the game page\n\u2022 Haven for PC: games at full speed, in a window of their own\n\u2022 Save sync with Google Drive, shared by phone and PC\n\u2022 Haven for PC plays PSP: OpenGL cores, and the phone's Graphics tab\n\u2022 Haven for PC: the phone's in-game menu\n\u2022 Haven for PC looks like the phone: its home, system, game, search pages\n\u2022 desktop: bundle the runtime modules the packaged app needs\n\u2022 desktop README: Windows cores published; Dolphin's blocker"
+  "versionCode": 156,
+  "versionName": "0.1.156",
+  "apk": "haven/Haven-0.1.156.apk",
+  "notes": "First Haven for PC release (Windows installer, no admin needed). DS core 10 on both.\n\u2022 release.sh: use a JDK with jpackage for Haven for PC's installer\n\u2022 Merge Haven for PC installer (74 MB MSI, per-user, phone+PC release)\n\u2022 Haven for PC: ship the basic Material icons\n\u2022 Haven for PC: install per user, without an admin prompt\n\u2022 Haven for PC: an installer small enough to release, versioned like the phone"
 }

@@ -1,0 +1,7 @@
+{
+  "versionCode": 156,
+  "versionName": "0.1.156",
+  "msi": "haven/pc/Haven-0.1.156.msi",
+  "size": 74875332,
+  "notes": "First Haven for PC release (Windows installer, no admin needed). DS core 10 on both.\n\u2022 release.sh: use a JDK with jpackage for Haven for PC's installer\n\u2022 Merge Haven for PC installer (74 MB MSI, per-user, phone+PC release)\n\u2022 Haven for PC: ship the basic Material icons\n\u2022 Haven for PC: install per user, without an admin prompt\n\u2022 Haven for PC: an installer small enough to release, versioned like the phone"
+}
