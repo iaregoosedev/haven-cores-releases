@@ -1,7 +1,7 @@
 {
-  "versionCode": 171,
-  "versionName": "0.1.171",
-  "msi": "haven/pc/Haven-0.1.171.msi",
-  "size": 75219396,
-  "notes": "\u2022 Pick up on any device: one save point shared by phone and PC"
+  "versionCode": 173,
+  "versionName": "0.1.173",
+  "msi": "haven/pc/Haven-0.1.173.msi",
+  "size": 75235780,
+  "notes": "\u2022 Haven for PC: send the pick-up point you just left, not the one before\n\u2022 Pick up on any device: say when another device played a different file of the game"
 }

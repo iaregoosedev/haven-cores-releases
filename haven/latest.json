@@ -1,6 +1,6 @@
 {
-  "versionCode": 171,
-  "versionName": "0.1.171",
-  "apk": "haven/Haven-0.1.171.apk",
-  "notes": "\u2022 Pick up on any device: one save point shared by phone and PC"
+  "versionCode": 173,
+  "versionName": "0.1.173",
+  "apk": "haven/Haven-0.1.173.apk",
+  "notes": "\u2022 Haven for PC: send the pick-up point you just left, not the one before\n\u2022 Pick up on any device: say when another device played a different file of the game"
 }
