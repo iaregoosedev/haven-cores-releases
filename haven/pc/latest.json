@@ -1,7 +1,7 @@
 {
-  "versionCode": 158,
-  "versionName": "0.1.158",
-  "msi": "haven/pc/Haven-0.1.158.msi",
-  "size": 74875332,
-  "notes": "Cooler play on phones, and a Frame rate setting in the game menu\n\u2022 Player: a Frame rate setting (Match game, Full screen, 30 fps)\n\u2022 Cooler play on phones: 60 Hz while a game runs, performance hints, idle cart at 30 fps"
+  "versionCode": 160,
+  "versionName": "0.1.160",
+  "msi": "haven/pc/Haven-0.1.160.msi",
+  "size": 74879428,
+  "notes": "Link a second game from inside a GBA game, and saves that follow you between phone and PC\n\u2022 Haven for PC: get the latest save before a game, send saves before quitting\n\u2022 Link a second game into a running GBA game; resume points sync both ways"
 }
