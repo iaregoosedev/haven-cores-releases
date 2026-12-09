@@ -1,6 +1,6 @@
 {
-  "versionCode": 156,
-  "versionName": "0.1.156",
-  "apk": "haven/Haven-0.1.156.apk",
-  "notes": "First Haven for PC release (Windows installer, no admin needed). DS core 10 on both.\n\u2022 release.sh: use a JDK with jpackage for Haven for PC's installer\n\u2022 Merge Haven for PC installer (74 MB MSI, per-user, phone+PC release)\n\u2022 Haven for PC: ship the basic Material icons\n\u2022 Haven for PC: install per user, without an admin prompt\n\u2022 Haven for PC: an installer small enough to release, versioned like the phone"
+  "versionCode": 158,
+  "versionName": "0.1.158",
+  "apk": "haven/Haven-0.1.158.apk",
+  "notes": "Cooler play on phones, and a Frame rate setting in the game menu\n\u2022 Player: a Frame rate setting (Match game, Full screen, 30 fps)\n\u2022 Cooler play on phones: 60 Hz while a game runs, performance hints, idle cart at 30 fps"
 }
