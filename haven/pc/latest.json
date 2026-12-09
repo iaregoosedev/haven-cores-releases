@@ -1,7 +1,7 @@
 {
-  "versionCode": 182,
-  "versionName": "0.1.182",
-  "msi": "haven/pc/Haven-0.1.182.msi",
-  "size": 75280828,
-  "notes": "\u2022 Haven for PC: the game gets the keyboard back after the menu closes\n\u2022 Haven for PC: use the shared own pick-up point logic\n\u2022 Phone: ask where to carry on when another device left a game somewhere else"
+  "versionCode": 184,
+  "versionName": "0.1.184",
+  "msi": "haven/pc/Haven-0.1.184.msi",
+  "size": 75297212,
+  "notes": "\u2022 Fix six ways a save could be lost (from the QA audit)\n\u2022 Game page: the file name under the title, phone and PC\n\u2022 Haven for PC: the game gets the keyboard back after the menu closes"
 }
