@@ -1,7 +1,7 @@
 {
-  "versionCode": 177,
-  "versionName": "0.1.177",
-  "msi": "haven/pc/Haven-0.1.177.msi",
+  "versionCode": 178,
+  "versionName": "0.1.178",
+  "msi": "haven/pc/Haven-0.1.178.msi",
   "size": 75280828,
-  "notes": "\u2022 Save sync: a blank game save never replaces a real one\n\u2022 Haven for PC: switching the DS to OpenGL no longer loses your place\n\u2022 Haven for PC: a more modern Windows look, and Haven Setup\n\u2022 Haven for PC: send the pick-up point you just left, not the one before\n\u2022 Pick up on any device: say when another device played a different file of the game\n\u2022 Pick up on any device: one save point shared by phone and PC"
+  "notes": "\u2022 Phone: ask where to carry on when another device left a game somewhere else"
 }
