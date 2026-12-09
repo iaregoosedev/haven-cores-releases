@@ -1,6 +1,6 @@
 {
-  "versionCode": 205,
-  "versionName": "0.1.205",
-  "apk": "haven/Haven-0.1.205.apk",
-  "notes": "\u2022 Wire up the sync fixes: device ids, shared folder backend, conflict copies\n\u2022 Switch: note why the downloaded engine is loaded from private storage (lint)\n\u2022 Save sync: duplicates on Drive, clock skew, conflict copies, pruning, device ids, atomic writes\n\u2022 Player: fix fourteen bugs from the QA audit\n\u2022 Lint: fix the errors outside the player\n\u2022 Box art: back off when GitHub rate-limits\n\u2022 Back up and transfer nothing, on every Android version\n\u2022 Build: fail instead of versionCode 1 when git can't count commits\n\u2022 Settings: WebDAV only switches on after a working test; RA state off the main thread\n\u2022 Settings: start from defaults when the settings file is unreadable\n\u2022 Updates: open Android's install prompt from Haven's screen\n\u2022 Achievements: hash zipped ROMs from a cache file, not memory\n\u2022 Library: each game once, whatever the folders (from the QA audit)\n\u2022 Haven for PC: fixes from the code audit\n\u2022 Only Haven's own emulators: no stock libretro downloads"
+  "versionCode": 206,
+  "versionName": "0.1.206",
+  "apk": "haven/Haven-0.1.206.apk",
+  "notes": "\u2022 NES and SNES are back, on Haven's own emulators"
 }
