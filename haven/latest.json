@@ -1,6 +1,6 @@
 {
-  "versionCode": 168,
-  "versionName": "0.1.168",
-  "apk": "haven/Haven-0.1.168.apk",
-  "notes": "RetroAchievements in Haven for PC's player\n\u2022 Merge Haven for PC: RetroAchievements in the player\n\u2022 Merge remote-tracking branch 'origin/main' into claude/haven-pc\n\u2022 Haven for PC: a settings save that Windows refuses is retried, then logged\n\u2022 CheevosTest: run it against a scratch HAVEN_HOME\n\u2022 Merge remote-tracking branch 'origin/main' into claude/haven-pc\n\u2022 CheevosTest: CHEEVOS_USER signs in as a given user with the saved token\n\u2022 Haven for PC: RetroAchievements in the player"
+  "versionCode": 170,
+  "versionName": "0.1.170",
+  "apk": "haven/Haven-0.1.170.apk",
+  "notes": "Haven for PC checks for updates and installs them in one click\n\u2022 release.sh: leave merge commits out of the release notes\n\u2022 Haven for PC: update check and one-click update, as on the phone"
 }
