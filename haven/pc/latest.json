@@ -1,8 +1,9 @@
 {
-  "versionCode": 185,
-  "versionName": "0.1.185",
-  "msi": "haven/pc/Haven-0.1.185.msi",
-  "size": 75305404,
-  "notes": "\u2022 Security: check what Haven downloads and installs (from the QA audit)",
-  "sig": "vIIy07eZwTpdjajUC3U7PUC3nvF7AzlP0dAOD2pZv+6HLliqtjoLnMUon/0g+93UNmUZefccE57swAooh808DQ=="
+  "versionCode": 205,
+  "versionName": "0.1.205",
+  "msi": "haven/pc/Haven-0.1.205.msi",
+  "size": 75407804,
+  "notes": "\u2022 Wire up the sync fixes: device ids, shared folder backend, conflict copies\n\u2022 Switch: note why the downloaded engine is loaded from private storage (lint)\n\u2022 Save sync: duplicates on Drive, clock skew, conflict copies, pruning, device ids, atomic writes\n\u2022 Player: fix fourteen bugs from the QA audit\n\u2022 Lint: fix the errors outside the player\n\u2022 Box art: back off when GitHub rate-limits\n\u2022 Back up and transfer nothing, on every Android version\n\u2022 Build: fail instead of versionCode 1 when git can't count commits\n\u2022 Settings: WebDAV only switches on after a working test; RA state off the main thread\n\u2022 Settings: start from defaults when the settings file is unreadable\n\u2022 Updates: open Android's install prompt from Haven's screen\n\u2022 Achievements: hash zipped ROMs from a cache file, not memory\n\u2022 Library: each game once, whatever the folders (from the QA audit)\n\u2022 Haven for PC: fixes from the code audit\n\u2022 Only Haven's own emulators: no stock libretro downloads",
+  "sig": "qN2HmZ9chKNXx2Sxdo1gtFO8Yhn8cXRR87rlxlAmNP5+ugFAwaaKQEY7EdxHKupM10OUfuo8x6Ihd+rQxumIAQ==",
+  "sha256": "cdc1844936b97b098483ce0df46fa79d7fd65e5685ca810622ec810d5cbdbe11"
 }
