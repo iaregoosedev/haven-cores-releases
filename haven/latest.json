@@ -1,6 +1,6 @@
 {
-  "versionCode": 178,
-  "versionName": "0.1.178",
-  "apk": "haven/Haven-0.1.178.apk",
-  "notes": "\u2022 Phone: ask where to carry on when another device left a game somewhere else"
+  "versionCode": 180,
+  "versionName": "0.1.180",
+  "apk": "haven/Haven-0.1.180.apk",
+  "notes": "\u2022 Haven for PC: use the shared own pick-up point logic"
 }
