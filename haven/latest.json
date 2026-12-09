@@ -1,6 +1,6 @@
 {
-  "versionCode": 170,
-  "versionName": "0.1.170",
-  "apk": "haven/Haven-0.1.170.apk",
-  "notes": "Haven for PC checks for updates and installs them in one click\n\u2022 release.sh: leave merge commits out of the release notes\n\u2022 Haven for PC: update check and one-click update, as on the phone"
+  "versionCode": 171,
+  "versionName": "0.1.171",
+  "apk": "haven/Haven-0.1.171.apk",
+  "notes": "\u2022 Pick up on any device: one save point shared by phone and PC"
 }

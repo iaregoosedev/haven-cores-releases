@@ -1,7 +1,7 @@
 {
-  "versionCode": 170,
-  "versionName": "0.1.170",
-  "msi": "haven/pc/Haven-0.1.170.msi",
-  "size": 75198916,
-  "notes": "Haven for PC checks for updates and installs them in one click\n\u2022 release.sh: leave merge commits out of the release notes\n\u2022 Haven for PC: update check and one-click update, as on the phone"
+  "versionCode": 171,
+  "versionName": "0.1.171",
+  "msi": "haven/pc/Haven-0.1.171.msi",
+  "size": 75219396,
+  "notes": "\u2022 Pick up on any device: one save point shared by phone and PC"
 }
