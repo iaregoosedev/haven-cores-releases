@@ -1,6 +1,6 @@
 {
-  "versionCode": 208,
-  "versionName": "0.1.208",
-  "apk": "haven/Haven-0.1.208.apk",
-  "notes": "\u2022 SNES goes back to Snes9x, on Haven's own build\n\u2022 Credits: FCEUmm is GPL-2.0-or-later"
+  "versionCode": 215,
+  "versionName": "0.1.215",
+  "apk": "haven/Haven-0.1.215.apk",
+  "notes": "\u2022 GBA 5 on phone and PC; a state the emulator couldn't save is never written\n\u2022 PC plays GBA 4, the same build as the phone; pick-up points load after the first frame\n\u2022 One list of core builds for phone and PC, and a test that they match\n\u2022 Cores match Haven's own code on x86 devices\n\u2022 PlayerSaveSync: the clock stays the trailing parameter\n\u2022 Wii, GameCube and PSP in-game saves sync; Dolphin pick-up points stay with their build\n\u2022 Updates: download the newest version, and keep the previous file one release longer"
 }
