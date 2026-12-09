@@ -1,6 +1,6 @@
 {
-  "versionCode": 184,
-  "versionName": "0.1.184",
-  "apk": "haven/Haven-0.1.184.apk",
-  "notes": "\u2022 Fix six ways a save could be lost (from the QA audit)\n\u2022 Game page: the file name under the title, phone and PC\n\u2022 Haven for PC: the game gets the keyboard back after the menu closes"
+  "versionCode": 185,
+  "versionName": "0.1.185",
+  "apk": "haven/Haven-0.1.185.apk",
+  "notes": "\u2022 Security: check what Haven downloads and installs (from the QA audit)"
 }
