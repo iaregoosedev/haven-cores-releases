@@ -1,9 +1,9 @@
 {
-  "versionCode": 223,
-  "versionName": "0.1.223",
-  "msi": "haven/pc/Haven-0.1.223.msi",
+  "versionCode": 224,
+  "versionName": "0.1.224",
+  "msi": "haven/pc/Haven-0.1.224.msi",
   "size": 75456956,
-  "notes": "\u2022 A quieter, console-inspired look (Gallery)\n\u2022 Clear the app's lint warnings",
-  "sig": "qQ0uoJXSBEiDHniMKVG1REPxpvHXguS4v17bDBveHKUpOHoOjQZVJG3kE+XIsUFERSzWy8HhzqKARDg/GAomBw==",
-  "sha256": "418b0e14c433431dc83d76364288f1c159a7784c8faf3d9a22c8d898e66652a9"
+  "notes": "\u2022 Polish the new look: tighter top without art, rings on every pick, readable card",
+  "sig": "mivgY78QeaokelyypCu0wYvY/V+JAidUfxzyfHQ88dCT+Q6fpWBmqYxQzevDdxSz3SUgrHJFOHA9LoTRNBZVDg==",
+  "sha256": "e7c3f0171257c25bbc98ad9475f01313ee949017fde448a34e8640b341b881e8"
 }
