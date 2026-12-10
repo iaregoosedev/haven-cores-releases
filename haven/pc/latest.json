@@ -1,9 +1,9 @@
 {
-  "versionCode": 215,
-  "versionName": "0.1.215",
-  "msi": "haven/pc/Haven-0.1.215.msi",
-  "size": 75420092,
-  "notes": "\u2022 GBA 5 on phone and PC; a state the emulator couldn't save is never written\n\u2022 PC plays GBA 4, the same build as the phone; pick-up points load after the first frame\n\u2022 One list of core builds for phone and PC, and a test that they match\n\u2022 Cores match Haven's own code on x86 devices\n\u2022 PlayerSaveSync: the clock stays the trailing parameter\n\u2022 Wii, GameCube and PSP in-game saves sync; Dolphin pick-up points stay with their build\n\u2022 Updates: download the newest version, and keep the previous file one release longer",
-  "sig": "Ej9OiR3lo3Q3jaLeXBvtixoPlmv8ku86LyGgVbhvtxE/afiprODfYUh2UMpTYUzhjpqXpRGhh7c5zk4hmGXqAA==",
-  "sha256": "17f7e58290efa6024da7033b40bb4a5f6e4918ce924ab06b90456ce537300123"
+  "versionCode": 216,
+  "versionName": "0.1.216",
+  "msi": "haven/pc/Haven-0.1.216.msi",
+  "size": 75436476,
+  "notes": "\u2022 Drive: wait out \"slow down\", say when Drive is full, and only sign out when sign-in failed",
+  "sig": "IJDkK/Y7mKE+Cr9U4HoyICSM1NjkyFD8o53zl+xYoZK8yRxHp840hit5eyxgUucLfSjLsr70x6nJZb7HYpMyAw==",
+  "sha256": "34a61b716739accb8854616ff4f2f77bf6319318fa8792539c1b106413f9ca1a"
 }
