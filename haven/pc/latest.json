@@ -1,10 +1,10 @@
 {
-  "versionCode": 226,
-  "versionName": "0.1.226",
-  "msi": "haven/pc/Haven-0.1.226.msi",
+  "versionCode": 228,
+  "versionName": "0.1.228",
+  "msi": "haven/pc/Haven-0.1.228.msi",
   "size": 75579836,
-  "notes": "\u2022 Bold console style: Chakra Petch, system colours, pill buttons",
-  "sig": "azj20KbKPHDtyt2z9It+4A1lbZyywK4/View/M8wJwUw+8V8B42A+OAxb16G0TM+bLkm686Ka5RSHo5W4r3yCQ==",
-  "sha256": "d49bd1c2d4737cf2db68e0b94b00b4c8214623957bc5de8bc253799ebd17b83f",
-  "url": "https://github.com/iaregoosedev/haven-cores-releases/releases/download/haven-0.1.226/Haven-0.1.226.msi"
+  "notes": "\u2022 Wii pointer lands under the finger",
+  "sig": "SeUC5FBxfVhNrzOd32aIlk7duNIIXZc0WEr0GMPr08AWiNpd+tG1I9IIRKO9e0LFmzxd0l3AQMnLVbG4UxjdDw==",
+  "sha256": "54db2fbaa8a3f808eda97a53323cedadf489c979c6247cce42bdeb3cecb55a5b",
+  "url": "https://github.com/iaregoosedev/haven-cores-releases/releases/download/haven-0.1.228/Haven-0.1.228.msi"
 }
