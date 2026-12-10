@@ -1,6 +1,6 @@
 {
-  "versionCode": 224,
-  "versionName": "0.1.224",
-  "apk": "haven/Haven-0.1.224.apk",
-  "notes": "\u2022 Polish the new look: tighter top without art, rings on every pick, readable card"
+  "versionCode": 225,
+  "versionName": "0.1.225",
+  "apk": "haven/Haven-0.1.225.apk",
+  "notes": "\u2022 Ring-only focus on ringed buttons; PC installer as a GitHub release download"
 }

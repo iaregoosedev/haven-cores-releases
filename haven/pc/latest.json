@@ -1,9 +1,10 @@
 {
-  "versionCode": 224,
-  "versionName": "0.1.224",
-  "msi": "haven/pc/Haven-0.1.224.msi",
-  "size": 75456956,
-  "notes": "\u2022 Polish the new look: tighter top without art, rings on every pick, readable card",
-  "sig": "mivgY78QeaokelyypCu0wYvY/V+JAidUfxzyfHQ88dCT+Q6fpWBmqYxQzevDdxSz3SUgrHJFOHA9LoTRNBZVDg==",
-  "sha256": "e7c3f0171257c25bbc98ad9475f01313ee949017fde448a34e8640b341b881e8"
+  "versionCode": 225,
+  "versionName": "0.1.225",
+  "msi": "haven/pc/Haven-0.1.225.msi",
+  "size": 75461052,
+  "notes": "\u2022 Ring-only focus on ringed buttons; PC installer as a GitHub release download",
+  "sig": "Z8InUk3u3hm7nISmK+jfrd5iV2axQ90fJzZAqa85MC/zH2BIRMkyS5DmhCh+Fk3LwlQl5sIVA7qFUR77zpAbCA==",
+  "sha256": "24a7b93c7e7539529faf14b1353965c8bef1f4eaf15c79de9c29108e2d93d737",
+  "url": "https://github.com/iaregoosedev/haven-cores-releases/releases/download/haven-0.1.225/Haven-0.1.225.msi"
 }
