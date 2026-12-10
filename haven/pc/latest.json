@@ -1,9 +1,9 @@
 {
-  "versionCode": 216,
-  "versionName": "0.1.216",
-  "msi": "haven/pc/Haven-0.1.216.msi",
-  "size": 75436476,
-  "notes": "\u2022 Drive: wait out \"slow down\", say when Drive is full, and only sign out when sign-in failed",
-  "sig": "IJDkK/Y7mKE+Cr9U4HoyICSM1NjkyFD8o53zl+xYoZK8yRxHp840hit5eyxgUucLfSjLsr70x6nJZb7HYpMyAw==",
-  "sha256": "34a61b716739accb8854616ff4f2f77bf6319318fa8792539c1b106413f9ca1a"
+  "versionCode": 219,
+  "versionName": "0.1.219",
+  "msi": "haven/pc/Haven-0.1.219.msi",
+  "size": 75440572,
+  "notes": "\u2022 GBA filters: Original GBA, GBA SP and Game Boy Micro\n\u2022 Add a GBA screen filter: the real handheld's colours and pixel grid\n\u2022 Player: picture back behind the menu, bad files caught on every system, named devices in conflict copies",
+  "sig": "Tspbgs5Pmn99Ak4zW3rKFX1ubKsY8ATaej9dkWTOCC4WhTbyk/kK2B38UMw1yeKN6HPVgbgQYrGqYSOHRp4uAA==",
+  "sha256": "64139b858edc8410e2972f9faca29e9198070891e13a1f966b7055663990a684"
 }
