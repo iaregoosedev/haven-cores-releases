@@ -1,9 +1,9 @@
 {
-  "versionCode": 221,
-  "versionName": "0.1.221",
-  "msi": "haven/pc/Haven-0.1.221.msi",
-  "size": 75440572,
-  "notes": "\u2022 Dolphin pick-up points survive compatible core updates; RA key no longer sent\n\u2022 Take out the GBA filters; their saved picks become LCD grid",
-  "sig": "R4CDlMUR4qGGNcMN7yYlVNRendHx8ulSXknuAKpyXHsV6jgsfYd0dwkffOkdzX1UsazFstzOeIfckXE/UHlKBg==",
-  "sha256": "3be10748c37c28157587f21ef884617f454af91527cdf9ee0e21817a4c906dfb"
+  "versionCode": 223,
+  "versionName": "0.1.223",
+  "msi": "haven/pc/Haven-0.1.223.msi",
+  "size": 75456956,
+  "notes": "\u2022 A quieter, console-inspired look (Gallery)\n\u2022 Clear the app's lint warnings",
+  "sig": "qQ0uoJXSBEiDHniMKVG1REPxpvHXguS4v17bDBveHKUpOHoOjQZVJG3kE+XIsUFERSzWy8HhzqKARDg/GAomBw==",
+  "sha256": "418b0e14c433431dc83d76364288f1c159a7784c8faf3d9a22c8d898e66652a9"
 }

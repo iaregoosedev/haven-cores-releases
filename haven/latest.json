@@ -1,6 +1,6 @@
 {
-  "versionCode": 221,
-  "versionName": "0.1.221",
-  "apk": "haven/Haven-0.1.221.apk",
-  "notes": "\u2022 Dolphin pick-up points survive compatible core updates; RA key no longer sent\n\u2022 Take out the GBA filters; their saved picks become LCD grid"
+  "versionCode": 223,
+  "versionName": "0.1.223",
+  "apk": "haven/Haven-0.1.223.apk",
+  "notes": "\u2022 A quieter, console-inspired look (Gallery)\n\u2022 Clear the app's lint warnings"
 }
