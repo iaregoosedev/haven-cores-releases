@@ -1,10 +1,10 @@
 {
-  "versionCode": 225,
-  "versionName": "0.1.225",
-  "msi": "haven/pc/Haven-0.1.225.msi",
-  "size": 75461052,
-  "notes": "\u2022 Ring-only focus on ringed buttons; PC installer as a GitHub release download",
-  "sig": "Z8InUk3u3hm7nISmK+jfrd5iV2axQ90fJzZAqa85MC/zH2BIRMkyS5DmhCh+Fk3LwlQl5sIVA7qFUR77zpAbCA==",
-  "sha256": "24a7b93c7e7539529faf14b1353965c8bef1f4eaf15c79de9c29108e2d93d737",
-  "url": "https://github.com/iaregoosedev/haven-cores-releases/releases/download/haven-0.1.225/Haven-0.1.225.msi"
+  "versionCode": 226,
+  "versionName": "0.1.226",
+  "msi": "haven/pc/Haven-0.1.226.msi",
+  "size": 75579836,
+  "notes": "\u2022 Bold console style: Chakra Petch, system colours, pill buttons",
+  "sig": "azj20KbKPHDtyt2z9It+4A1lbZyywK4/View/M8wJwUw+8V8B42A+OAxb16G0TM+bLkm686Ka5RSHo5W4r3yCQ==",
+  "sha256": "d49bd1c2d4737cf2db68e0b94b00b4c8214623957bc5de8bc253799ebd17b83f",
+  "url": "https://github.com/iaregoosedev/haven-cores-releases/releases/download/haven-0.1.226/Haven-0.1.226.msi"
 }
