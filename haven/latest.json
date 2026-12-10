@@ -1,6 +1,6 @@
 {
-  "versionCode": 219,
-  "versionName": "0.1.219",
-  "apk": "haven/Haven-0.1.219.apk",
-  "notes": "\u2022 GBA filters: Original GBA, GBA SP and Game Boy Micro\n\u2022 Add a GBA screen filter: the real handheld's colours and pixel grid\n\u2022 Player: picture back behind the menu, bad files caught on every system, named devices in conflict copies"
+  "versionCode": 221,
+  "versionName": "0.1.221",
+  "apk": "haven/Haven-0.1.221.apk",
+  "notes": "\u2022 Dolphin pick-up points survive compatible core updates; RA key no longer sent\n\u2022 Take out the GBA filters; their saved picks become LCD grid"
 }

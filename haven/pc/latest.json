@@ -1,9 +1,9 @@
 {
-  "versionCode": 219,
-  "versionName": "0.1.219",
-  "msi": "haven/pc/Haven-0.1.219.msi",
+  "versionCode": 221,
+  "versionName": "0.1.221",
+  "msi": "haven/pc/Haven-0.1.221.msi",
   "size": 75440572,
-  "notes": "\u2022 GBA filters: Original GBA, GBA SP and Game Boy Micro\n\u2022 Add a GBA screen filter: the real handheld's colours and pixel grid\n\u2022 Player: picture back behind the menu, bad files caught on every system, named devices in conflict copies",
-  "sig": "Tspbgs5Pmn99Ak4zW3rKFX1ubKsY8ATaej9dkWTOCC4WhTbyk/kK2B38UMw1yeKN6HPVgbgQYrGqYSOHRp4uAA==",
-  "sha256": "64139b858edc8410e2972f9faca29e9198070891e13a1f966b7055663990a684"
+  "notes": "\u2022 Dolphin pick-up points survive compatible core updates; RA key no longer sent\n\u2022 Take out the GBA filters; their saved picks become LCD grid",
+  "sig": "R4CDlMUR4qGGNcMN7yYlVNRendHx8ulSXknuAKpyXHsV6jgsfYd0dwkffOkdzX1UsazFstzOeIfckXE/UHlKBg==",
+  "sha256": "3be10748c37c28157587f21ef884617f454af91527cdf9ee0e21817a4c906dfb"
 }
