@@ -1,6 +1,6 @@
 {
-  "versionCode": 228,
-  "versionName": "0.1.228",
-  "apk": "haven/Haven-0.1.228.apk",
-  "notes": "\u2022 Wii pointer lands under the finger"
+  "versionCode": 229,
+  "versionName": "0.1.229",
+  "apk": "haven/Haven-0.1.229.apk",
+  "notes": "\u2022 Wii pointer: Dolphin's fit for discs, the libogc fit for homebrew"
 }
