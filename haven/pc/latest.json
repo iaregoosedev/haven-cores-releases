@@ -1,10 +1,10 @@
 {
-  "versionCode": 229,
-  "versionName": "0.1.229",
-  "msi": "haven/pc/Haven-0.1.229.msi",
-  "size": 75583932,
-  "notes": "\u2022 Wii pointer: Dolphin's fit for discs, the libogc fit for homebrew",
-  "sig": "telaVxuQG4kU1gpyXNT1sY+KH+zf5RGcciVvyF1DPjvchNrCs3NM4aPuwn5gYJeHWweyskegTWtAWxx6/TaAAQ==",
-  "sha256": "f6a6f0c626db0a6a0ae2c0d9faec4562f292c1286fed64886e13e94f2ee5539b",
-  "url": "https://github.com/iaregoosedev/haven-cores-releases/releases/download/haven-0.1.229/Haven-0.1.229.msi"
+  "versionCode": 231,
+  "versionName": "0.1.231",
+  "msi": "haven/pc/Haven-0.1.231.msi",
+  "size": 75579836,
+  "notes": "\u2022 Wii: line up the pointer per game so it lands under the finger",
+  "sig": "yi+kVsuJbKpZfistDaM5B3s+FZmVj9fR7YHBuEwGlqYcZ79Go0qEAruP5a16luXc1ODv0PXEeHfizTmVrhUBBw==",
+  "sha256": "ef34d1624913a33f083696919ddfc9ef73862f7a601b30d33eeca7ad5a68f8d9",
+  "url": "https://github.com/iaregoosedev/haven-cores-releases/releases/download/haven-0.1.231/Haven-0.1.231.msi"
 }
