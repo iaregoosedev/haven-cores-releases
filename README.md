@@ -17,6 +17,7 @@ Downloads for the [Haven](https://github.com/iaregoosedev/haven) Android launche
 | `psp` | PlayStation Portable. Built from [PPSSPP](https://github.com/hrydgard/ppsspp) v1.20.4, unchanged; each zip also carries PPSSPP's run-time assets (fonts, VFPU tables). | GPL-2.0-or-later |
 | `wii` | Wii and GameCube. Built from Dolphin's libretro core ([libretro/dolphin](https://github.com/libretro/dolphin), December 2026, on [Dolphin](https://dolphin-emu.org) 2609b). Release 1 is unchanged; release 2 adds DolphinBar support (Haven's patch in haven-cores `wii/patches`). Each zip also carries Dolphin's `Data/Sys` files (game fixes, fonts) under `system/dolphin-emu/Sys`. arm64-v8a and x86_64 only. | GPL-2.0-or-later |
 | `switch` | Nintendo Switch homebrew and games, with the player's own keys and firmware (Haven never supplies keys, firmware or games). Built from [Eden](https://git.eden-emu.dev/eden-emu/eden) v0.2.1, unchanged. Not a libretro core: Haven's Switch player runs it directly; the zip keeps the same file name. arm64-v8a zips also carry Eden's GPU driver hook libraries. | GPL-3.0-or-later |
+| `wiiu` | Wii U, in Haven for PC only (Windows). Built from [cemu-libretro](https://github.com/WizzardSK/cemu-libretro) (commit 290dd22), the libretro port of [Cemu](https://cemu.info), unchanged. Each zip also carries Cemu's `gameProfiles` (per-game settings) under `system/Cemu`; it does not carry keys, system fonts or any Wii U system files, which the player supplies. No save states. | MPL-2.0 |
 
 ## Source
 
