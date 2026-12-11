@@ -1,10 +1,10 @@
 {
-  "versionCode": 243,
-  "versionName": "0.1.243",
-  "msi": "haven/pc/Haven-0.1.243.msi",
-  "size": 75608508,
-  "notes": "\u2022 PS1 disc lists: write the byte-order mark as an escape (lint)\n\u2022 Core fingerprints: drop the Wii U line the merge doubled\n\u2022 Wii core release 3: the Wii Menu and GameCube start-up screen\n\u2022 Player: PlayStation games and the PlayStation Menu\n\u2022 Open a console's own menu: Wii Menu, GameCube, DS, from the player's dumps\n\u2022 Wii U: play in Haven for PC (Cemu), list Wii U games on both",
-  "sig": "QjJCWhf/byQ3KK8VKi9of9U36H3G4nKVQQSdkoffPIUlirDM9BJgAHkkvUgL2UMVJjsvVtXE9BhdaaLTZw1IBQ==",
-  "sha256": "89cc5af225320384a6512a91871c02d00d76e52dc16e9132804dedc655dddb1d",
-  "url": "https://github.com/iaregoosedev/haven-cores-releases/releases/download/haven-0.1.243/Haven-0.1.243.msi"
+  "versionCode": 245,
+  "versionName": "0.1.245",
+  "msi": "haven/pc/Haven-0.1.245.msi",
+  "size": 75604412,
+  "notes": "\u2022 Wii U on the phone: Vulkan in the player, Cemu for arm64 phones",
+  "sig": "v0Oh6YwYsXZjVFBcexeEOYxklPHJg2RtqGb4B1UixvpkQcslazKvbV9RhA8iAsrR+2T3BGMzL+CRUgQn0gUkDg==",
+  "sha256": "665977f5cfadb8f9eb78a1c0500252119f2b88b5de478be4f9026f5e5631528b",
+  "url": "https://github.com/iaregoosedev/haven-cores-releases/releases/download/haven-0.1.245/Haven-0.1.245.msi"
 }

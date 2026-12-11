@@ -1,6 +1,6 @@
 {
-  "versionCode": 243,
-  "versionName": "0.1.243",
-  "apk": "haven/Haven-0.1.243.apk",
-  "notes": "\u2022 PS1 disc lists: write the byte-order mark as an escape (lint)\n\u2022 Core fingerprints: drop the Wii U line the merge doubled\n\u2022 Wii core release 3: the Wii Menu and GameCube start-up screen\n\u2022 Player: PlayStation games and the PlayStation Menu\n\u2022 Open a console's own menu: Wii Menu, GameCube, DS, from the player's dumps\n\u2022 Wii U: play in Haven for PC (Cemu), list Wii U games on both"
+  "versionCode": 245,
+  "versionName": "0.1.245",
+  "apk": "haven/Haven-0.1.245.apk",
+  "notes": "\u2022 Wii U on the phone: Vulkan in the player, Cemu for arm64 phones"
 }
