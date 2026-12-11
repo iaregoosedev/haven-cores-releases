@@ -1,10 +1,10 @@
 {
-  "versionCode": 231,
-  "versionName": "0.1.231",
-  "msi": "haven/pc/Haven-0.1.231.msi",
+  "versionCode": 234,
+  "versionName": "0.1.234",
+  "msi": "haven/pc/Haven-0.1.234.msi",
   "size": 75579836,
-  "notes": "\u2022 Wii: line up the pointer per game so it lands under the finger",
-  "sig": "yi+kVsuJbKpZfistDaM5B3s+FZmVj9fR7YHBuEwGlqYcZ79Go0qEAruP5a16luXc1ODv0PXEeHfizTmVrhUBBw==",
-  "sha256": "ef34d1624913a33f083696919ddfc9ef73862f7a601b30d33eeca7ad5a68f8d9",
-  "url": "https://github.com/iaregoosedev/haven-cores-releases/releases/download/haven-0.1.231/Haven-0.1.231.msi"
+  "notes": "\u2022 Easier-to-read game pages, system pages in the system's colour, prune old PC downloads\n\u2022 Wii: line up the pointer by itself the first time a game is touched",
+  "sig": "yiZ+Yy8JKvLg5Qwvqf+E5IfETmJPWV5z1oXkYQXbwLgXJfGhAw8k1QH5zxqRCsoYGqscL8VWhqsC7+Hx6GPnBw==",
+  "sha256": "1ad9ac4d3c65da5fdbbba2680defeaf62a281540df20a623d32fee4a3e01e498",
+  "url": "https://github.com/iaregoosedev/haven-cores-releases/releases/download/haven-0.1.234/Haven-0.1.234.msi"
 }

@@ -1,6 +1,6 @@
 {
-  "versionCode": 231,
-  "versionName": "0.1.231",
-  "apk": "haven/Haven-0.1.231.apk",
-  "notes": "\u2022 Wii: line up the pointer per game so it lands under the finger"
+  "versionCode": 234,
+  "versionName": "0.1.234",
+  "apk": "haven/Haven-0.1.234.apk",
+  "notes": "\u2022 Easier-to-read game pages, system pages in the system's colour, prune old PC downloads\n\u2022 Wii: line up the pointer by itself the first time a game is touched"
 }
