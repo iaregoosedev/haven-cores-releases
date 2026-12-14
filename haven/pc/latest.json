@@ -1,10 +1,10 @@
 {
-  "versionCode": 246,
-  "versionName": "0.1.246",
-  "msi": "haven/pc/Haven-0.1.246.msi",
-  "size": 75608508,
-  "notes": "\u2022 Player: steady 60 Hz while the pad is pressed; quick taps reach the game",
-  "sig": "8aNsDoBxCkFp1pveY98kskvNCea9La3YYWlpLjUKZ599e2MiDUMLZ24epmpY32gvWsFFfo98dWSY1kQBADoeDw==",
-  "sha256": "b9229262e2fe1e4523bd32232a79eb49c0d18dc9eb2db425a88bac46afc401db",
-  "url": "https://github.com/iaregoosedev/haven-cores-releases/releases/download/haven-0.1.246/Haven-0.1.246.msi"
+  "versionCode": 272,
+  "versionName": "0.1.272",
+  "msi": "haven/pc/Haven-0.1.272.msi",
+  "size": 75612604,
+  "notes": "\u2022 Core fingerprints from the published releases (wii/4, wiiu/4)\n\u2022 Auto resolution: Wii and GameCube follow heat only (Dolphin reports 120 fps for 60 fps games)\n\u2022 Auto resolution: a game is behind only when it's short two checks running\n\u2022 Auto resolution: one heat reading per check, and log every check's reasons\n\u2022 Auto resolution: start each game at the step the screen is worth, unless the phone is warm\n\u2022 Auto resolution: climb back at a charging phone's usual heat; find options a core registers late\n\u2022 Switch: one stats loop per game\n\u2022 Wii U: automatic resolution below native, live, and the game's real frame rate\n\u2022 Wii U: automatic resolution, from half the TV picture to 2x, changed while the game runs\n\u2022 Switch: the display follows the game's 30 or 60 fps\n\u2022 Pin the rebuilt wii/4 core (live resolution change)\n\u2022 Wii and GameCube: automatic resolution, and a Graphics tab\n\u2022 Player: automatic resolution for PlayStation\n\u2022 Switch: automatic resolution at game start, within the phone's heat\n\u2022 Player: automatic resolution, as sharp as the screen shows within the phone's heat",
+  "sig": "HltRShs4ysKVu1rRQa5u3YnswO9KZ+1eGZfmmKBVmfLB6uyKvJPbZXi0HmjCBx0oazVo+D1uPw9aznoCtQ42BQ==",
+  "sha256": "5f03e2d2c55d377e4b325c4aec633c1512099a9b30355cb720542e93af324670",
+  "url": "https://github.com/iaregoosedev/haven-cores-releases/releases/download/haven-0.1.272/Haven-0.1.272.msi"
 }
