@@ -1,6 +1,6 @@
 {
-  "versionCode": 272,
-  "versionName": "0.1.272",
-  "apk": "haven/Haven-0.1.272.apk",
-  "notes": "\u2022 Core fingerprints from the published releases (wii/4, wiiu/4)\n\u2022 Auto resolution: Wii and GameCube follow heat only (Dolphin reports 120 fps for 60 fps games)\n\u2022 Auto resolution: a game is behind only when it's short two checks running\n\u2022 Auto resolution: one heat reading per check, and log every check's reasons\n\u2022 Auto resolution: start each game at the step the screen is worth, unless the phone is warm\n\u2022 Auto resolution: climb back at a charging phone's usual heat; find options a core registers late\n\u2022 Switch: one stats loop per game\n\u2022 Wii U: automatic resolution below native, live, and the game's real frame rate\n\u2022 Wii U: automatic resolution, from half the TV picture to 2x, changed while the game runs\n\u2022 Switch: the display follows the game's 30 or 60 fps\n\u2022 Pin the rebuilt wii/4 core (live resolution change)\n\u2022 Wii and GameCube: automatic resolution, and a Graphics tab\n\u2022 Player: automatic resolution for PlayStation\n\u2022 Switch: automatic resolution at game start, within the phone's heat\n\u2022 Player: automatic resolution, as sharp as the screen shows within the phone's heat"
+  "versionCode": 274,
+  "versionName": "0.1.274",
+  "apk": "haven/Haven-0.1.274.apk",
+  "notes": "\u2022 Merge: close a game file Haven hands an emulator exactly once (rare Wii U load crash)"
 }
