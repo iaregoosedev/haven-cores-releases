@@ -1,10 +1,10 @@
 {
-  "versionCode": 274,
-  "versionName": "0.1.274",
-  "msi": "haven/pc/Haven-0.1.274.msi",
+  "versionCode": 278,
+  "versionName": "0.1.278",
+  "msi": "haven/pc/Haven-0.1.278.msi",
   "size": 75604412,
-  "notes": "\u2022 Merge: close a game file Haven hands an emulator exactly once (rare Wii U load crash)",
-  "sig": "IhEOoytLj9I0v3vvqoe5jjAI9gJLHJ/mOkvXrDvwv8m92hYV9bPGycCQ33WSoalmFCFDR73wa3b4Hz7VRCXDAw==",
-  "sha256": "35ebc7411e3f5fd7cf519d30e789abb6a29762398e87578f6d142094ff37f352",
-  "url": "https://github.com/iaregoosedev/haven-cores-releases/releases/download/haven-0.1.274/Haven-0.1.274.msi"
+  "notes": "\u2022 Player: choose the picture's shape (Original, 4:3, 16:9, Stretch to fill) per system\n\u2022 Wii: Restart powers the game on afresh, so a new picture shape takes\n\u2022 Wii: the picture shape follows the screen (4:3 on a Fold, 16:9 on a phone held sideways)",
+  "sig": "e+wQboR0YnSnfUzJWcRzYv6Fzmb6LBN1rBesyyTmFWi9p84aWmCsA2ISsXTik8xBkXFo+1olQJyBnLlRGEuqDw==",
+  "sha256": "d5ce11f2e9ef2c20242c08ec14d3e259e8e0b213ad02cca74d8dde58142542c1",
+  "url": "https://github.com/iaregoosedev/haven-cores-releases/releases/download/haven-0.1.278/Haven-0.1.278.msi"
 }
