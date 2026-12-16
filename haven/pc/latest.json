@@ -1,10 +1,10 @@
 {
-  "versionCode": 280,
-  "versionName": "0.1.280",
-  "msi": "haven/pc/Haven-0.1.280.msi",
+  "versionCode": 281,
+  "versionName": "0.1.281",
+  "msi": "haven/pc/Haven-0.1.281.msi",
   "size": 75612604,
-  "notes": "\u2022 Player: games start without waiting on every other game's saves; steadier sound",
-  "sig": "SXuaMCk4GEoFfvrwnLMZacNCC4VDZ2Txrn1zSDAE/urSKkfYJQJTSsAiWzddqeknWJ9Htl93x3PIBnZYkx3NAw==",
-  "sha256": "237422d228051039d4ed83bbc850c66d899d56eb475333f6999a214367a163c7",
-  "url": "https://github.com/iaregoosedev/haven-cores-releases/releases/download/haven-0.1.280/Haven-0.1.280.msi"
+  "notes": "\u2022 Player: a game starting no longer waits for a full sync; start times recorded",
+  "sig": "N90Z8HQeTd8HpTvmKd5GaqbDeuQ3bbV9i+sg27F+XJsN5Us2OSuc1NyDkEFmD+nJHhmUN0GbbqtMI9dCixqcCw==",
+  "sha256": "ed1422017531089ddcf0c8fb766472bf7ca4758f5d2d9a12ecfdda3dc65c2c13",
+  "url": "https://github.com/iaregoosedev/haven-cores-releases/releases/download/haven-0.1.281/Haven-0.1.281.msi"
 }
