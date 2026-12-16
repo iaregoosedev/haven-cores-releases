@@ -1,10 +1,10 @@
 {
-  "versionCode": 279,
-  "versionName": "0.1.279",
-  "msi": "haven/pc/Haven-0.1.279.msi",
-  "size": 75608508,
-  "notes": "\u2022 Player: a game whose file can't be opened no longer closes Haven; safe start after a crash\n\u2022 Player: choose the picture's shape (Original, 4:3, 16:9, Stretch to fill) per system\n\u2022 Wii: Restart powers the game on afresh, so a new picture shape takes\n\u2022 Wii: the picture shape follows the screen (4:3 on a Fold, 16:9 on a phone held sideways)\n\u2022 Core fingerprints from the published releases (wii/4, wiiu/4)\n\u2022 LibretroDroid: close a game file opened for a core only once\n\u2022 Auto resolution: Wii and GameCube follow heat only (Dolphin reports 120 fps for 60 fps games)\n\u2022 Auto resolution: a game is behind only when it's short two checks running\n\u2022 Auto resolution: one heat reading per check, and log every check's reasons\n\u2022 Auto resolution: start each game at the step the screen is worth, unless the phone is warm\n\u2022 Auto resolution: climb back at a charging phone's usual heat; find options a core registers late\n\u2022 Switch: one stats loop per game\n\u2022 Wii U: automatic resolution below native, live, and the game's real frame rate\n\u2022 Wii U: automatic resolution, from half the TV picture to 2x, changed while the game runs\n\u2022 Switch: the display follows the game's 30 or 60 fps",
-  "sig": "she+y62QFryEhPVagSg5+C/rQApQgc2g+xtK8sGYoPm/GckBPwmlFvUBo7ySKglghjWT8Dauetah/Dia8Gl9Bw==",
-  "sha256": "4950b0f403ca89eb1eea5021a72e81ca88ad74fb38da9a5f62827bdf92606824",
-  "url": "https://github.com/iaregoosedev/haven-cores-releases/releases/download/haven-0.1.279/Haven-0.1.279.msi"
+  "versionCode": 280,
+  "versionName": "0.1.280",
+  "msi": "haven/pc/Haven-0.1.280.msi",
+  "size": 75612604,
+  "notes": "\u2022 Player: games start without waiting on every other game's saves; steadier sound",
+  "sig": "SXuaMCk4GEoFfvrwnLMZacNCC4VDZ2Txrn1zSDAE/urSKkfYJQJTSsAiWzddqeknWJ9Htl93x3PIBnZYkx3NAw==",
+  "sha256": "237422d228051039d4ed83bbc850c66d899d56eb475333f6999a214367a163c7",
+  "url": "https://github.com/iaregoosedev/haven-cores-releases/releases/download/haven-0.1.280/Haven-0.1.280.msi"
 }
