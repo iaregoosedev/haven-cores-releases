@@ -1,6 +1,6 @@
 {
-  "versionCode": 281,
-  "versionName": "0.1.281",
-  "apk": "haven/Haven-0.1.281.apk",
-  "notes": "\u2022 Player: a game starting no longer waits for a full sync; start times recorded"
+  "versionCode": 282,
+  "versionName": "0.1.282",
+  "apk": "haven/Haven-0.1.282.apk",
+  "notes": "\u2022 Sync: pick-up points stream to and from the cloud; a game's start checks only its system"
 }

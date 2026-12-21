@@ -1,10 +1,10 @@
 {
-  "versionCode": 281,
-  "versionName": "0.1.281",
-  "msi": "haven/pc/Haven-0.1.281.msi",
-  "size": 75612604,
-  "notes": "\u2022 Player: a game starting no longer waits for a full sync; start times recorded",
-  "sig": "N90Z8HQeTd8HpTvmKd5GaqbDeuQ3bbV9i+sg27F+XJsN5Us2OSuc1NyDkEFmD+nJHhmUN0GbbqtMI9dCixqcCw==",
-  "sha256": "ed1422017531089ddcf0c8fb766472bf7ca4758f5d2d9a12ecfdda3dc65c2c13",
-  "url": "https://github.com/iaregoosedev/haven-cores-releases/releases/download/haven-0.1.281/Haven-0.1.281.msi"
+  "versionCode": 282,
+  "versionName": "0.1.282",
+  "msi": "haven/pc/Haven-0.1.282.msi",
+  "size": 75633084,
+  "notes": "\u2022 Sync: pick-up points stream to and from the cloud; a game's start checks only its system",
+  "sig": "NV8i0umpJ7ioEtyx209l6qlLPO/iDwj0nsLjz0tX45gAu/Oo148QRvDsHyphQ+En1E+NKZlRadZrW7nNhFYXAQ==",
+  "sha256": "530a553a3fa3552fc6fa65b9650dd69492156ee7b61b880f1b4e9225ceccc72d",
+  "url": "https://github.com/iaregoosedev/haven-cores-releases/releases/download/haven-0.1.282/Haven-0.1.282.msi"
 }
