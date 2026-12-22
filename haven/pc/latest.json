@@ -1,10 +1,10 @@
 {
-  "versionCode": 282,
-  "versionName": "0.1.282",
-  "msi": "haven/pc/Haven-0.1.282.msi",
-  "size": 75633084,
-  "notes": "\u2022 Sync: pick-up points stream to and from the cloud; a game's start checks only its system",
-  "sig": "NV8i0umpJ7ioEtyx209l6qlLPO/iDwj0nsLjz0tX45gAu/Oo148QRvDsHyphQ+En1E+NKZlRadZrW7nNhFYXAQ==",
-  "sha256": "530a553a3fa3552fc6fa65b9650dd69492156ee7b61b880f1b4e9225ceccc72d",
-  "url": "https://github.com/iaregoosedev/haven-cores-releases/releases/download/haven-0.1.282/Haven-0.1.282.msi"
+  "versionCode": 283,
+  "versionName": "0.1.283",
+  "msi": "haven/pc/Haven-0.1.283.msi",
+  "size": 75649468,
+  "notes": "\u2022 Every system starts a game after fetching only what it needs; PC and link play too",
+  "sig": "h2WC+MBqaLjABPUuW2O4FivbAseWoEIgckcDRfb7VKirZ/kYA07iq9+1zEV+9f+G2SthaaIGw0wB1FrwG9z/CA==",
+  "sha256": "85a94bc8092e9c1b1ed4a308c9ea29f03f6c727e2dc572aabc806f8437266937",
+  "url": "https://github.com/iaregoosedev/haven-cores-releases/releases/download/haven-0.1.283/Haven-0.1.283.msi"
 }
